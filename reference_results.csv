@@ -1,0 +1,2 @@
+method,precision,recall,F1,coherent_recall
+Rules plus exact source quantity,1.0,1.0,1.0,1.0
