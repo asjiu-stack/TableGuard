@@ -1,4 +1,9 @@
-# TableGuard
+<p align="center">
+  <img src="./assets/portfolio-cover.svg" alt="TableGuard 프로젝트 표지" width="100%" />
+</p>
+
+<p align="center"><strong>문서 표의 수량·단가·세금·합계 사이의 숫자 불일치를 탐지하는 프로젝트.</strong></p>
+<p align="center">Python · scikit-learn · Kaggle</p>
 
 문서 표의 수량, 단가, 할인, 세금, 합계 사이에서 숫자 불일치를 찾는 프로젝트입니다. 합성 청구서의 오류를 세 방법으로 탐지하고 문서 단위로 분리한 테스트 집합에서 비교합니다.
 
